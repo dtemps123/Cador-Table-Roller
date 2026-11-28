@@ -2,7 +2,7 @@
     "table": "npc-unusual-occupation",
     "dice": "1d12",
     "results": {
-        "1": "Traveling preacher",
+        "1": "Traveling preacher (any deity or tradition; no prescribed ancestry or patron)",
         "2": "Undertaker",
         "3": "Snake-oil salesman",
         "4": "Traveling musician",

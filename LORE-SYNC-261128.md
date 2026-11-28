@@ -1,0 +1,297 @@
+# Eccentric East — JSON lore synchronization (261128)
+
+Data-only overlay for Cador-Table-Roller v0.4 launcher. Contains every existing authored base record and generation table, merging the six location archives. No executable code, Git metadata, active campaign logs, or ID counter files included. Back up/merge local edits; do not overwrite active or locally modified records blindly. Extract inside the repository root. Existing ID allocator scans records and preserves local counters.
+
+Sources: 261128 Legendarium, Handbook, map; approved subsequent religious entries in conversation. Sylvarath is the final elven name. Original source references retained; supplemental provenance appended to updated records.
+
+## Inventory
+
+| Directory | Included | Changed |
+|---|---:|---:|
+| adventure-location-records | 35 | 35 |
+| faction-encounter-tables | 24 | 11 |
+| faction-plot-records | 10 | 10 |
+| job-and-rumor-records | 168 | 61 |
+| jobs-and-rumors-tables | 17 | 1 |
+| npc-generation-tables | 41 | 2 |
+| npc-records | 145 | 145 |
+
+Existing JSON data files: 440; modified: 265; unchanged: 175. Two new standalone DM lore-reference JSON files.
+
+## Editorial decisions
+
+- Individual faith is not automatically assigned from ancestry or faction. NPC source profiles carry cultural context, not personal belief. Duergar society has no religion; mind flayers are not deities.
+- Public job postings and rumors retain the original uncertainty; related IDs and contextual DM fields are possible connections, not confirmation. The Barrow of the Reed King is Ssaresh-associated, so its original patron/ruler remain unknown rather than making it a confirmed frogfolk shrine.
+- Religion references in encounter/travel tables are optional scene details, not new encounter types or probabilities. No dice, row weights, stat blocks, campaign dates, or statuses changed.
+- Existing source page numbers are original provenance, not independently re-indexed. Exact hex coordinates, final settlement placement, and future illithid colony development remain pending. No active plots advanced.
+- Existing local changes (including the user’s L-TH-001 fix) were not available beyond the uploaded snapshot; this overlay reproduces the corrected Vaelwood terminology and should be merged with any other local edits.
+- Existing location-to-job/rumor references are mirrored into the associated templates, retaining direct versus potential wording in DM notes.
+- New lore-reference files are independent lookup resources; current GUIs do not automatically roll religions or load these reference files. No GUI changes required.
+
+## Per-file change manifest
+
+- `adventure-location-records/L-BV-000.json`: region_detail, current_state, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-BV-001.json`: discovery, points_of_interest, source_reference, region_detail
+- `adventure-location-records/L-BV-002.json`: discovery, points_of_interest, source_reference, region_detail
+- `adventure-location-records/L-BV-003.json`: discovery, points_of_interest, source_reference, region_detail
+- `adventure-location-records/L-BV-004.json`: discovery, points_of_interest, source_reference, region_detail
+- `adventure-location-records/L-BV-005.json`: discovery, points_of_interest, source_reference, region_detail
+- `adventure-location-records/L-BV-006.json`: discovery, points_of_interest, source_reference, region_detail
+- `adventure-location-records/L-QS-001.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-QS-002.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-QS-003.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-RV-000.json`: region_detail, current_state, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-RV-001.json`: points_of_interest, discovery, source_reference, region_detail
+- `adventure-location-records/L-RV-002.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-RV-003.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-RV-004.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-RV-005.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-RV-006.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-SD-001.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-SD-002.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-SD-003.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-TH-000.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-TH-001.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-TH-002.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-TH-003.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-TH-004.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-TH-005.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-TH-006.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-WB-000.json`: region_detail, current_state, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-WB-001.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-WB-002.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-WB-003.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-WB-004.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-WB-005.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-WB-006.json`: region_detail, points_of_interest, discovery, source_reference
+- `adventure-location-records/L-WB-007.json`: region_detail, current_state, points_of_interest, discovery, source_reference
+- `faction-encounter-tables/faction-encounter-blackvein.json`: results
+- `faction-encounter-tables/faction-encounter-eastern-highlands.json`: results
+- `faction-encounter-tables/faction-encounter-redvale.json`: results
+- `faction-encounter-tables/faction-encounter-southern-deserts.json`: results
+- `faction-encounter-tables/faction-encounter-subterranean-realms.json`: results
+- `faction-encounter-tables/faction-encounter-thornhollow.json`: results
+- `faction-encounter-tables/faction-encounter-westbridge.json`: results
+- `faction-encounter-tables/travel-narration-blackvein.json`: results
+- `faction-encounter-tables/travel-narration-redvale.json`: results
+- `faction-encounter-tables/travel-narration-thornhollow.json`: results
+- `faction-encounter-tables/travel-narration-westbridge.json`: results
+- `faction-plot-records/P-001.json`: current_state, related_records, source_reference, source_profile
+- `faction-plot-records/P-002.json`: source_reference, source_profile
+- `faction-plot-records/P-003.json`: source_reference, source_profile
+- `faction-plot-records/P-004.json`: current_state, related_records, source_reference, source_profile
+- `faction-plot-records/P-005.json`: source_reference, source_profile
+- `faction-plot-records/P-006.json`: source_reference, source_profile
+- `faction-plot-records/P-007.json`: current_state, related_records, source_reference, source_profile
+- `faction-plot-records/P-008.json`: source_reference, source_profile
+- `faction-plot-records/P-009.json`: current_state, related_records, source_reference, source_profile
+- `faction-plot-records/P-010.json`: source_reference, source_profile
+- `job-and-rumor-records/base-jobs/J-BV-003.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-BV-005.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-BV-006.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-BV-007.json`: objective
+- `job-and-rumor-records/base-jobs/J-BV-009.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-BV-010.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-BV-013.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-BV-020.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-RV-001.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-RV-003.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-RV-006.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-RV-007.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-RV-016.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-RV-018.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-RV-020.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-TH-001.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-TH-002.json`: posting, objective, related_plots
+- `job-and-rumor-records/base-jobs/J-TH-003.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-TH-005.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-TH-006.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-TH-014.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-TH-019.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-WB-006.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-WB-007.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-WB-009.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-WB-010.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-WB-011.json`: objective, related_plots, related_locations
+- `job-and-rumor-records/base-jobs/J-WB-012.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-WB-014.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-WB-018.json`: objective, related_plots
+- `job-and-rumor-records/base-jobs/J-WL-003.json`: objective, related_locations
+- `job-and-rumor-records/base-jobs/J-WL-005.json`: objective, related_locations
+- `job-and-rumor-records/base-rumors/R-BV-001.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-BV-006.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-BV-007.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-BV-011.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-BV-012.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-BV-014.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-BV-017.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-RV-002.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-RV-005.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-RV-009.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-RV-014.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-RV-016.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-RV-019.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-RV-020.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-TH-006.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-TH-010.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-TH-016.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-TH-017.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-TH-018.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-TH-020.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-WB-002.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-WB-004.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-WB-005.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-WB-008.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-WB-009.json`: first_lead, related_plots
+- `job-and-rumor-records/base-rumors/R-WB-014.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-WB-015.json`: first_lead, related_locations
+- `job-and-rumor-records/base-rumors/R-WB-016.json`: first_lead
+- `job-and-rumor-records/base-rumors/R-WB-017.json`: first_lead
+- `jobs-and-rumors-tables/job-board-thornhollow.json`: results
+- `npc-generation-tables/npc-naming-conventions.json`: results
+- `npc-generation-tables/npc-unusual-occupation.json`: results
+- `npc-records/base-npcs/N-001.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-002.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-003.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-004.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-005.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-006.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-007.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-008.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-009.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-010.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-011.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-012.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-013.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-014.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-015.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-016.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-017.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-018.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-019.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-020.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-021.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-022.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-023.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-024.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-025.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-026.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-027.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-028.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-029.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-030.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-031.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-032.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-033.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-034.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-035.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-036.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-037.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-038.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-039.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-040.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-041.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-042.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-043.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-044.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-045.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-046.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-047.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-048.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-049.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-050.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-051.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-052.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-053.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-054.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-055.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-056.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-057.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-058.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-059.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-060.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-061.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-062.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-063.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-064.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-065.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-066.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-067.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-068.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-069.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-070.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-071.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-072.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-073.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-074.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-075.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-076.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-077.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-078.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-079.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-080.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-081.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-082.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-083.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-084.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-085.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-086.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-087.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-088.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-089.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-090.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-091.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-092.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-093.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-094.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-095.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-096.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-097.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-098.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-099.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-100.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-101.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-102.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-103.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-104.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-105.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-106.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-107.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-108.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-109.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-110.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-111.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-112.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-113.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-114.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-115.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-116.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-117.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-118.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-119.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-120.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-121.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-122.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-123.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-124.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-125.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-126.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-127.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-128.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-129.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-130.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-131.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-132.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-133.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-134.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-135.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-136.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-137.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-138.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-139.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-140.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-141.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-142.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-143.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-144.json`: source_profile, source_reference
+- `npc-records/base-npcs/N-145.json`: source_profile, source_reference

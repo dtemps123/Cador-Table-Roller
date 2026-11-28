@@ -2,7 +2,7 @@
     "location_id": "L-WB-005",
     "name": "The Wandering Isle",
     "region": "Westbridge",
-    "region_detail": "Lake Ophar — reported at several widely separated positions.",
+    "region_detail": "Lake Ophar — reported at several widely separated positions.\n\nGeographical context: Lake Ophar; reported positions vary, so no single hex assigned.",
     "category_tag": "island",
     "location_category": "Natural wonders; supernatural sites; ancient sites",
     "site_type": "island | Natural wonders; supernatural sites; ancient sites | Apparently mobile wooded island containing ancient ruins.",
@@ -10,8 +10,8 @@
     "current_state": "The island is occasionally sighted outside the usual shipping lanes. Its wooded shore, unusual trees, and remnants of stone buildings distinguish it from ordinary islands. Navigation charts record conflicting sightings, and attempts to revisit its reported position have often failed. No explanation for its apparent movement has been established.",
     "inhabitants": "Woodland and shoreline wildlife; any other inhabitants, including the creature described in Namaris legend, remain undetermined.",
     "danger_level": "Low to moderate when approached in calm conditions; uncertain if the island moves or its ruins are disturbed.",
-    "points_of_interest": "Wooded shoreline; ancient trees; collapsed stone houses; a paved clearing; worn landing steps; an inland pool; unusual formations along the submerged shore.\n\nUnresolved elements: Whether the island moves physically, appears in different places through magic, or is subject to another phenomenon; The origin and fate of the stone settlement; Whether the island is a living creature, as some stories claim; Whether visitors can predict its appearance or departure.",
-    "discovery": "Lake Ophar — reported at several widely separated positions. Fishermen’s charts and Namaris stories preserve accounts of sightings. A current sighting may provide a more reliable lead than historical bearings.",
+    "points_of_interest": "Wooded shoreline; ancient trees; collapsed stone houses; a paved clearing; worn landing steps; an inland pool; unusual formations along the submerged shore.\n\nUnresolved elements: Whether the island moves physically, appears in different places through magic, or is subject to another phenomenon; The origin and fate of the stone settlement; Whether the island is a living creature, as some stories claim; Whether visitors can predict its appearance or departure.\n\nReligious context (DM reference; optional details are not established discoveries): Namaris associate deep waters and mysteries with Oraelun; the island’s movement and builders remain unexplained.",
+    "discovery": "Lake Ophar — reported at several widely separated positions. Fishermen’s charts and Namaris stories preserve accounts of sightings. A current sighting may provide a more reliable lead than historical bearings.\n\nGeographical context: Lake Ophar; reported positions vary, so no single hex assigned.",
     "discoverability": "Conditional. Its position must be established through a current sighting or other reliable means of locating it.",
     "hex_coordinates": "",
     "related_plots": "",
@@ -19,7 +19,7 @@
     "developments": "",
     "related_records": "Rumor: R-WB-002 — The Island That Walks — Direct. The island and its stone ruins are the subject of the rumor.\n\nNotable individuals and factions: Vellis Duskfin (N-056) — may know Namaris traditions concerning the island; Namaris divers and independent lake fishermen.",
     "record_status": "Proposed scaffold — placement pending; no campaign events recorded",
-    "source_reference": "Westbridge location scaffolding; Handbook v0.4 regional hooks, jobs, rumors and faction plots where referenced; new site details proposed.",
+    "source_reference": "Westbridge location scaffolding; Handbook v0.4 regional hooks, jobs, rumors and faction plots where referenced; new site details proposed.\n\nLore synchronization 261128: Legendarium v1.1, Handbook v0.5, map v0.3, and subsequent approved pantheon development (Divine Concord, Wilderfolk gods, Sylvarath, Khardûm; duergar loss of faith).",
     "notable_individuals_and_factions": "Vellis Duskfin (N-056) — may know Namaris traditions concerning the island.\nNamaris divers and independent lake fishermen.",
     "unresolved_elements": "Whether the island moves physically, appears in different places through magic, or is subject to another phenomenon.\nThe origin and fate of the stone settlement.\nWhether the island is a living creature, as some stories claim.\nWhether visitors can predict its appearance or departure."
 }

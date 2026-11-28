@@ -2,7 +2,7 @@
     "location_id": "L-TH-006",
     "name": "Shinglebrook",
     "region": "Thornhollow",
-    "region_detail": "Along a lesser woodland stream outside the principal timber roads.",
+    "region_detail": "Along a lesser woodland stream outside the principal timber roads.\n\nGeographical context: Lesser stream in the Vaelwood region; exact stream pending.",
     "category_tag": "settlement",
     "location_category": "Inhabited locations",
     "site_type": "settlement | Inhabited locations | Independent woodland hamlet and craft community.",
@@ -10,8 +10,8 @@
     "current_state": "The inhabitants continue to sell shingles, baskets, wooden vessels, and other small manufactured goods to traveling merchants. They manage nearby woodland through customary agreements governing the cutting and replacement of trees. Trade is modest but dependable, and no immediate dispute or crisis threatens the hamlet.",
     "inhabitants": "A small population of human, halfling, and half-elven craftspeople and their families; occasional merchants, woodland travelers, and visiting relatives from other independent settlements.",
     "danger_level": "Low within the hamlet; ordinary woodland hazards along its approaches.",
-    "points_of_interest": "Cluster of timber cottages; shared drying shed; shingle-splitting benches; basketry workshop; footbridge; managed coppice; streamside communal washing place.\n\nUnresolved elements: The names, personalities, and relationships of the residents; The precise extent of the hamlet’s customary woodland rights; Its eventual commercial relationships with the growing timber industry.",
-    "discovery": "Along a lesser woodland stream outside the principal timber roads. Independent merchants purchasing finished woodwork know the hamlet. Travelers following the stream or asking for supplies may be directed there.",
+    "points_of_interest": "Cluster of timber cottages; shared drying shed; shingle-splitting benches; basketry workshop; footbridge; managed coppice; streamside communal washing place.\n\nUnresolved elements: The names, personalities, and relationships of the residents; The precise extent of the hamlet’s customary woodland rights; Its eventual commercial relationships with the growing timber industry.\n\nReligious context (DM reference; optional details are not established discoveries): Domestic offerings to Aldra or Amelisse and local woodland customs may be encountered; individual households vary.",
+    "discovery": "Along a lesser woodland stream outside the principal timber roads. Independent merchants purchasing finished woodwork know the hamlet. Travelers following the stream or asking for supplies may be directed there.\n\nGeographical context: Lesser stream in the Vaelwood region; exact stream pending.",
     "discoverability": "Obvious",
     "hex_coordinates": "",
     "related_plots": "",
@@ -19,7 +19,7 @@
     "developments": "",
     "related_records": "No established faction plots, quests, jobs, or rumors currently pertain to this location.\n\nNotable individuals and factions: Independent residents of Shinglebrook; Traveling merchants and neighboring woodland communities.",
     "record_status": "Proposed scaffold — placement pending; no campaign events recorded",
-    "source_reference": "Thornhollow location scaffolding; Handbook v0.4 regional hooks, jobs, rumors and faction plots where referenced; new site details proposed.",
+    "source_reference": "Thornhollow location scaffolding; Handbook v0.4 regional hooks, jobs, rumors and faction plots where referenced; new site details proposed.\n\nLore synchronization 261128: Legendarium v1.1, Handbook v0.5, map v0.3, and subsequent approved pantheon development (Divine Concord, Wilderfolk gods, Sylvarath, Khardûm; duergar loss of faith).",
     "notable_individuals_and_factions": "Independent residents of Shinglebrook.\nTraveling merchants and neighboring woodland communities.",
     "unresolved_elements": "The names, personalities, and relationships of the residents.\nThe precise extent of the hamlet’s customary woodland rights.\nIts eventual commercial relationships with the growing timber industry."
 }

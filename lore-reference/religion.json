@@ -1,0 +1,615 @@
+{
+    "source": "Lore synchronization 261128: Legendarium v1.1, Handbook v0.5, map v0.3, and subsequent approved pantheon development (Divine Concord, Wilderfolk gods, Sylvarath, Khardûm; duergar loss of faith).",
+    "scope": "DM reference; cultural associations never prescribe individual worship. Duergar details are DM-only.",
+    "traditions": {
+        "Divine Concord": "Eight gods embody mortal ideals; regional emphases differ.",
+        "Wilderfolk": "No common pantheon; these ten are prominent among countless local gods.",
+        "Sylvarath": "The First Spirits; shared elven heritage predating the Coalition. Nature and enduring mysteries; Qasari gnomes participate.",
+        "Khardûm": "The Eternal Three; all three worshiped in each Lost Hold and diaspora communities."
+    },
+    "deities": [
+        {
+            "pantheon": "Divine Concord",
+            "name": "Rolant",
+            "epithet": "The Honorable Champion",
+            "alignment": "LG",
+            "domains": [
+                "War",
+                "Life"
+            ],
+            "portfolio": [
+                "Honor",
+                "courage",
+                "chivalry",
+                "sacrifice",
+                "integrity"
+            ],
+            "principal_affinity": "Southern affinity; shared across Cador",
+            "holy_symbol": "An upright sword before a golden shield",
+            "customs": "Knights, soldiers and protectors invoke him; honor through conduct."
+        },
+        {
+            "pantheon": "Divine Concord",
+            "name": "Othmar",
+            "epithet": "The Just Sovereign",
+            "alignment": "LN",
+            "domains": [
+                "Order",
+                "War"
+            ],
+            "portfolio": [
+                "Justice",
+                "order",
+                "authority",
+                "duty",
+                "discipline"
+            ],
+            "principal_affinity": "Southern affinity; shared across Cador",
+            "holy_symbol": "Balanced scales beneath a crown",
+            "customs": "Authority and obligations are inseparable; competing interpretations of rightful authority."
+        },
+        {
+            "pantheon": "Divine Concord",
+            "name": "Branneth",
+            "epithet": "The Master Artisan",
+            "alignment": "NG",
+            "domains": [
+                "Forge",
+                "Knowledge"
+            ],
+            "portfolio": [
+                "Industry",
+                "ingenuity",
+                "excellence",
+                "perseverance",
+                "merit"
+            ],
+            "principal_affinity": "Northern affinity; shared across Cador",
+            "holy_symbol": "Hammer crossed with a quill above an anvil",
+            "customs": "Mastery and productive labor; not exclusively craftspeople."
+        },
+        {
+            "pantheon": "Divine Concord",
+            "name": "Rennick",
+            "epithet": "The Free Wanderer",
+            "alignment": "CG",
+            "domains": [
+                "Trickery",
+                "Nature",
+                "Tempest"
+            ],
+            "portfolio": [
+                "Liberty",
+                "independence",
+                "self-determination",
+                "opportunity",
+                "resourcefulness"
+            ],
+            "principal_affinity": "Northern and frontier affinity",
+            "holy_symbol": "Broken shackle enclosing a four-pointed compass",
+            "customs": "New beginnings and freedom without deprivation of others; associated with Right of Free Hearth."
+        },
+        {
+            "pantheon": "Divine Concord",
+            "name": "Amelisse",
+            "epithet": "The Benevolent Guardian",
+            "alignment": "NG",
+            "domains": [
+                "Life",
+                "Peace",
+                "Nature"
+            ],
+            "portfolio": [
+                "Compassion",
+                "mercy",
+                "fellowship",
+                "generosity",
+                "stewardship"
+            ],
+            "principal_affinity": "Shared",
+            "holy_symbol": "Two open hands cradling a small flame",
+            "customs": "Hospitality, healing, reconciliation and care for displaced families."
+        },
+        {
+            "pantheon": "Divine Concord",
+            "name": "Meredain",
+            "epithet": "The Wise Counselor",
+            "alignment": "N",
+            "domains": [
+                "Knowledge",
+                "Light",
+                "Arcana"
+            ],
+            "portfolio": [
+                "Wisdom",
+                "truth",
+                "learning",
+                "prudence",
+                "discernment"
+            ],
+            "principal_affinity": "Shared",
+            "holy_symbol": "Open book bearing a single illuminated eye",
+            "customs": "Judicious use of knowledge; scholars, teachers and counselors."
+        },
+        {
+            "pantheon": "Divine Concord",
+            "name": "Malrec",
+            "epithet": "The Ascendant",
+            "alignment": "NE",
+            "domains": [
+                "War",
+                "Trickery",
+                "Death"
+            ],
+            "portfolio": [
+                "Ambition",
+                "power",
+                "distinction",
+                "supremacy",
+                "personal advancement"
+            ],
+            "principal_affinity": "Shared",
+            "holy_symbol": "Black crown upon a rising staircase",
+            "customs": "Success and power above the means of attainment; worship not prohibited."
+        },
+        {
+            "pantheon": "Divine Concord",
+            "name": "Iseldra",
+            "epithet": "The Keeper of Legacy",
+            "alignment": "LN",
+            "domains": [
+                "Grave",
+                "Knowledge",
+                "Twilight"
+            ],
+            "portfolio": [
+                "Tradition",
+                "remembrance",
+                "continuity",
+                "ancestry",
+                "acceptance of mortality"
+            ],
+            "principal_affinity": "Southern affinity; shared across Cador",
+            "holy_symbol": "Rooted tree within an unbroken silver circle",
+            "customs": "Ancestral remembrance, funerals, inheritance and continuity."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Tharvok",
+            "epithet": "The Great Herdsman",
+            "alignment": "NG",
+            "domains": [
+                "Life",
+                "Nature",
+                "Peace"
+            ],
+            "portfolio": [
+                "Livestock",
+                "migration",
+                "fertile pastures",
+                "hospitality",
+                "abundance"
+            ],
+            "principal_affinity": "Varkesh Herd-Clans",
+            "holy_symbol": "Curved horns enclosing a circle",
+            "customs": "Milk, braided horsehair and communal meals; seasonal migration and access to water."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Ghorzakh",
+            "epithet": "The Bloodied Tusk",
+            "alignment": "CE",
+            "domains": [
+                "War",
+                "Death"
+            ],
+            "portfolio": [
+                "Conquest",
+                "bloodshed",
+                "strength",
+                "fury",
+                "victory"
+            ],
+            "principal_affinity": "Ash-Tusk Host",
+            "holy_symbol": "Broken bloodstained tusk",
+            "customs": "Host elevates war god above older clan traditions; not all mountain orcs accept this."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Kizzik",
+            "epithet": "The First Spark",
+            "alignment": "CN",
+            "domains": [
+                "Forge",
+                "Knowledge"
+            ],
+            "portfolio": [
+                "Invention",
+                "metalworking",
+                "fire",
+                "salvage",
+                "discovery"
+            ],
+            "principal_affinity": "Cinderhook Warrens",
+            "holy_symbol": "Crooked iron nail surrounded by three sparks",
+            "customs": "Workshop shrines of discarded tools and failed inventions."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Skritch",
+            "epithet": "The Laughing Thief",
+            "alignment": "CE",
+            "domains": [
+                "Trickery"
+            ],
+            "portfolio": [
+                "Theft",
+                "deception",
+                "mischief",
+                "fortune",
+                "humiliation"
+            ],
+            "principal_affinity": "Rattleknife Mob",
+            "holy_symbol": "Grinning mouth above crossed knife and key",
+            "customs": "Stolen trinket offerings; other goblins may interpret trickster tales differently."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Ssaratha",
+            "epithet": "The First Mother",
+            "alignment": "N",
+            "domains": [
+                "Life",
+                "Nature",
+                "Grave"
+            ],
+            "portfolio": [
+                "Fertility",
+                "survival",
+                "nesting grounds",
+                "seasonal flooding",
+                "renewal"
+            ],
+            "principal_affinity": "Ssaresh Reedholds",
+            "holy_symbol": "Three eggs in a circle of woven reeds",
+            "customs": "Eggkeepers, sacred pools, fish/reed/hatched eggshell offerings; flood cycles."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Grolgub",
+            "epithet": "The King Beneath the Mire",
+            "alignment": "CE",
+            "domains": [
+                "Order",
+                "Nature",
+                "Trickery"
+            ],
+            "portfolio": [
+                "Kingship",
+                "tribute",
+                "gluttony",
+                "fecundity",
+                "dominion"
+            ],
+            "principal_affinity": "Mudcrown Court",
+            "holy_symbol": "Crown resting on a swollen toad",
+            "customs": "Court feasts and tribute; other frogfolk may invoke abundance without royal allegiance."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Eiran",
+            "epithet": "The Everlasting Wind",
+            "alignment": "N",
+            "domains": [
+                "Nature",
+                "Tempest",
+                "Grave"
+            ],
+            "portfolio": [
+                "Seasons",
+                "migration",
+                "ancestors",
+                "weather",
+                "passage of time"
+            ],
+            "principal_affinity": "Rathen Trail-Clans",
+            "holy_symbol": "Spiral enclosed within four outward-facing lines",
+            "customs": "Ancestral routes, hilltop ribbons, feathers and remembrance; winds carry voices of the dead in Rathen belief."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Aldra",
+            "epithet": "The Hearthmother",
+            "alignment": "NG",
+            "domains": [
+                "Life",
+                "Nature",
+                "Peace"
+            ],
+            "portfolio": [
+                "Hearths",
+                "harvests",
+                "kinship",
+                "shelter",
+                "sanctuary"
+            ],
+            "principal_affinity": "Briarhearth Freeholds",
+            "holy_symbol": "Hearth flame surrounded by briars",
+            "customs": "Domestic shrines, planting and harvest, hospitality; distinct from Amelisse in Briarhearth belief."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Khoruun",
+            "epithet": "The Mountain Father",
+            "alignment": "LN",
+            "domains": [
+                "Tempest",
+                "War",
+                "Order"
+            ],
+            "portfolio": [
+                "Mountains",
+                "storms",
+                "endurance",
+                "strength",
+                "sworn obligations"
+            ],
+            "principal_affinity": "Highcairn Clans",
+            "holy_symbol": "Three stacked stones beneath a jagged peak",
+            "customs": "Sacred cairns, travelers add stones, oaths and endurance contests."
+        },
+        {
+            "pantheon": "Wilderfolk",
+            "name": "Oggur",
+            "epithet": "The Ever-Hungry",
+            "alignment": "CE",
+            "domains": [
+                "Nature",
+                "War"
+            ],
+            "portfolio": [
+                "Hunger",
+                "feasting",
+                "strength",
+                "consumption",
+                "abundance"
+            ],
+            "principal_affinity": "Broadmaw Kindreds",
+            "holy_symbol": "Open mouth carved into a stone bowl",
+            "customs": "Stone bowls and food offerings; some families emphasize provisioning rather than predation."
+        },
+        {
+            "pantheon": "Sylvarath",
+            "name": "Aelthir",
+            "epithet": "The Ever-Growing",
+            "alignment": "NG",
+            "domains": [
+                "Nature",
+                "Life"
+            ],
+            "portfolio": [
+                "Living forests",
+                "growth",
+                "regeneration",
+                "abundance",
+                "renewal of life"
+            ],
+            "principal_affinity": "Velthari",
+            "holy_symbol": "Branching tree bearing leaves and blossoms with roots exposed",
+            "customs": "Managed groves, tree planting for births and deaths, responsible timber harvest."
+        },
+        {
+            "pantheon": "Sylvarath",
+            "name": "Nyssara",
+            "epithet": "The Veiled One",
+            "alignment": "N",
+            "domains": [
+                "Twilight",
+                "Trickery",
+                "Grave"
+            ],
+            "portfolio": [
+                "Shadows",
+                "silence",
+                "dreams",
+                "hidden places",
+                "passage beyond mortal perception"
+            ],
+            "principal_affinity": "Hollowbough",
+            "holy_symbol": "Crescent moon partly concealed behind three leaves",
+            "customs": "Quiet observances, hidden paths and groves, offerings in secluded places."
+        },
+        {
+            "pantheon": "Sylvarath",
+            "name": "Lethariel",
+            "epithet": "The Meeting of Waters",
+            "alignment": "NG",
+            "domains": [
+                "Nature",
+                "Life",
+                "Peace"
+            ],
+            "portfolio": [
+                "Rivers",
+                "tributaries",
+                "confluence",
+                "seasonal renewal",
+                "interconnectedness"
+            ],
+            "principal_affinity": "Thalenweald",
+            "holy_symbol": "Three flowing lines converging into a single stream",
+            "customs": "Confluences, shared waterways, flowers, woven grasses, wooden vessels."
+        },
+        {
+            "pantheon": "Sylvarath",
+            "name": "Tharavain",
+            "epithet": "The Root of Mountains",
+            "alignment": "LN",
+            "domains": [
+                "Nature",
+                "Forge",
+                "War"
+            ],
+            "portfolio": [
+                "Stone",
+                "mountains",
+                "earth",
+                "permanence",
+                "endurance"
+            ],
+            "principal_affinity": "Karrathi",
+            "holy_symbol": "Mountain peak above descending roots",
+            "customs": "Natural caverns, cliffs and careful extraction; protection of ancestral lands."
+        },
+        {
+            "pantheon": "Sylvarath",
+            "name": "Saelqira",
+            "epithet": "The Hidden Spring",
+            "alignment": "NG",
+            "domains": [
+                "Life",
+                "Nature",
+                "Order"
+            ],
+            "portfolio": [
+                "Springs",
+                "wells",
+                "subterranean waters",
+                "fertility",
+                "sustenance"
+            ],
+            "principal_affinity": "Qasari",
+            "holy_symbol": "Blue droplet beneath a golden arch",
+            "customs": "Wells and hydraulic maintenance as devotion; Qesh is mortal, not divine; gnomes also participate."
+        },
+        {
+            "pantheon": "Sylvarath",
+            "name": "Vaerethil",
+            "epithet": "The Undying Radiance",
+            "alignment": "N",
+            "domains": [
+                "Light",
+                "Knowledge",
+                "Arcana"
+            ],
+            "portfolio": [
+                "Sunlight",
+                "stars",
+                "celestial cycles",
+                "time",
+                "memory",
+                "revelation"
+            ],
+            "principal_affinity": "Veyrathi",
+            "holy_symbol": "Golden sun within a ring of seven stars",
+            "customs": "Observatories, archives, dawn and solstice observances."
+        },
+        {
+            "pantheon": "Sylvarath",
+            "name": "Oraelun",
+            "epithet": "The Unfathomable",
+            "alignment": "CN",
+            "domains": [
+                "Tempest",
+                "Nature"
+            ],
+            "portfolio": [
+                "Deep waters",
+                "currents",
+                "storms",
+                "submerged places",
+                "mysteries of the depths"
+            ],
+            "principal_affinity": "Namaris",
+            "holy_symbol": "Dark spiral enclosed within a cresting wave",
+            "customs": "Submerged sanctuaries, shells and polished stones; deep freshwater is as sacred as seas."
+        },
+        {
+            "pantheon": "Khardûm",
+            "name": "Dûrghan",
+            "epithet": "The First Stone",
+            "alignment": "LN",
+            "domains": [
+                "Nature",
+                "Order",
+                "War"
+            ],
+            "portfolio": [
+                "Earth",
+                "mountains",
+                "foundations",
+                "endurance",
+                "protection"
+            ],
+            "principal_affinity": "Kar-Durim; Blackpick affinity",
+            "holy_symbol": "Square stone bearing a single vertical rune",
+            "customs": "First stone of excavations, foundations, gates and protection."
+        },
+        {
+            "pantheon": "Khardûm",
+            "name": "Khaldrek",
+            "epithet": "The Eternal Smith",
+            "alignment": "LG",
+            "domains": [
+                "Forge",
+                "Knowledge",
+                "Light"
+            ],
+            "portfolio": [
+                "Fire",
+                "metal",
+                "creation",
+                "craftsmanship",
+                "industry"
+            ],
+            "principal_affinity": "Thuldren Deep; Emberhearth affinity",
+            "holy_symbol": "Hammer striking a glowing anvil",
+            "customs": "First object of a workshop, makers’ marks, apprenticeships."
+        },
+        {
+            "pantheon": "Khardûm",
+            "name": "Mordhild",
+            "epithet": "The Keeper of Names",
+            "alignment": "NG",
+            "domains": [
+                "Grave",
+                "Life",
+                "Knowledge"
+            ],
+            "portfolio": [
+                "Ancestry",
+                "kinship",
+                "remembrance",
+                "death",
+                "inheritance"
+            ],
+            "principal_affinity": "Durn Kharak; diaspora",
+            "holy_symbol": "Open stone tablet bearing three runes",
+            "customs": "Genealogies, funerary inscriptions, reciting the names of the departed."
+        }
+    ],
+    "duergar": {
+        "religion": "None. Ancestral worship entirely lost in duergar society. Illithids are overlords, not gods; obedience is coercion, not worship. No surviving cults or restoration-of-faith objective established.",
+        "visibility": "DM-only"
+    },
+    "individual_worship": "Any person or PC may worship any god(s), including outside their customary pantheon, or none; no ancestry-based restrictions. No automatic assignment of individual NPC faith. Death domain remains subject to DM discretion.",
+    "religious_relationships": {
+        "Wilderfolk": [
+            "Tharvok and Eiran: shared pastoral gatherings may acknowledge both gods.",
+            "Tharvok and Ghorzakh: responsibility for kin and livestock versus conquest.",
+            "Kizzik and Skritch: ingenuity through creation versus theft.",
+            "Ssaratha and Grolgub: wetland renewal versus royal sovereignty.",
+            "Aldra and Amelisse: similarities recognized, but Briarhearth regard Aldra as distinct.",
+            "Khoruun and Oggur: restraint and endurance versus consumption."
+        ],
+        "Sylvarath": [
+            "Aelthir and Nyssara: tended groves versus secluded sacred places.",
+            "Lethariel and Oraelun: confluence and depths; shared observances at Storbruhn mouth.",
+            "Tharavain and Lethariel: headwaters and downstream obligations.",
+            "Saelqira and Vaerethil: water stewardship and ancestral scholarship.",
+            "Tharavain and Saelqira: mountain springs and hidden waters."
+        ],
+        "Divine Concord": "Shared gods across north and south, competing interpretations; honor vs duty, merit vs ambition, liberty vs order, mercy vs judgment.",
+        "Khardûm": "All three gods revered in all holds; Kar-Durim favors Dûrghan, Thuldren Deep Khaldrek, Durn Kharak Mordhild. Diaspora retains faith; duergar do not."
+    }
+}
