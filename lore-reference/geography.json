@@ -1,24 +1,25 @@
 {
-    "source": "Lore synchronization 261128: Legendarium v1.1, Handbook v0.5, map v0.3, and subsequent approved pantheon development (Divine Concord, Wilderfolk gods, Sylvarath, Khardûm; duergar loss of faith).",
-    "coordinates": "Deferred; no numeric hex assignments inferred.",
-    "features": {
-        "Aldren": "Flows west from Lake Ophar to the Sardon Sea; bisects Cador.",
-        "Ostwyck": "Traditional eastern border; Ostwyck Fens impede heavy wagon travel.",
-        "Dornfell Range": "Northwestern boundary between Sardon Sea and Sea of Arvoss.",
-        "Greywardens": "Northeastern mountain barrier; eastern extension immediately south of Blackvein; Ironjaw Pass crosses it.",
-        "Copperglass Lake": "Source of Redwash.",
-        "Storbruhn": "Flows from northern uplands toward Lake Ophar; lower wetlands form Longmire.",
-        "Vaelwood": "Great northeastern woodland; Greenmantle refers to Velthari, not the forest name.",
-        "Longmire": "Lower Storbruhn marshes, also Mire of Many Kings.",
-        "Thalenweald": "Ancestral woodland divided into South Thalenweald and West Thalenweald by Great Eastway and settlement.",
-        "Kharazan Desert": "Sunwaste; western Qasari oases accessible from Westbridge via Lake Ophar and Saraveth Trail.",
-        "Aravethi Highlands": "Land of a Thousand Canyons; eastern desert highlands, Veyrathi.",
-        "Nahareth": "Hidden Waters of Qesh; shared subterranean waters and ancient hydraulic installations. Qesh discovered much of the system, not its creator; disruption cause undetermined.",
-        "Saraveth Trail": "Ancient high-elven passage of life; Road of Seven Wells, Road of Blue Lanterns, Sunroad, Qasiran Way; route and site placement not finalized.",
-        "Great Eastway": "King’s Highroad / Long Road / Marchway; principal freight route.",
-        "Prospector’s Road": "Northern alternative via Ostwyck Fens and Redvale, then Ironjaw Pass to Blackvein; pack travelers and livestock more practical than heavy wagons. Potential improvement not underway by default.",
-        "Western Customs House": "L-WB-007, established at western outlet of Lake Ophar into Aldren, Bellamy royal concession, duties both directions. Separate from proposed fortified station near mouth of Storbruhn (P-004).",
-        "Westbridge": "West bank of lower Storbruhn at Great Eastway crossing; Old Span crosses western channel to island.",
-        "Qasari": "Sand elves and fully integrated indigenous desert gnomes with equal rights; six-shooter joint gnomish/elven invention, commonly mistaken for Cadorian."
-    }
+  "source": "Lore synchronization 261128: Legendarium v1.1, Handbook v0.5, map v0.3, and subsequent approved pantheon development (Divine Concord, Wilderfolk gods, Sylvarath, Khardûm; duergar loss of faith).\n\nApproved hydronym revision 261129: Deadfall Creek (Common), Serevyn (elven).",
+  "coordinates": "Deferred; no numeric hex assignments inferred.",
+  "features": {
+    "Aldren": "Flows west from Lake Ophar to the Sardon Sea; bisects Cador.",
+    "Ostwyck": "Traditional eastern border; Ostwyck Fens impede heavy wagon travel.",
+    "Dornfell Range": "Northwestern boundary between Sardon Sea and Sea of Arvoss.",
+    "Greywardens": "Northeastern mountain barrier; eastern extension immediately south of Blackvein; Ironjaw Pass crosses it.",
+    "Copperglass Lake": "Source of Redwash.",
+    "Storbruhn": "Flows from northern uplands toward Lake Ophar; lower wetlands form Longmire.",
+    "Vaelwood": "Great northeastern woodland; Greenmantle refers to Velthari, not the forest name.",
+    "Longmire": "Lower Storbruhn marshes, also Mire of Many Kings.",
+    "Thalenweald": "Ancestral woodland divided into South Thalenweald and West Thalenweald by Great Eastway and settlement.",
+    "Kharazan Desert": "Sunwaste; western Qasari oases accessible from Westbridge via Lake Ophar and Saraveth Trail.",
+    "Aravethi Highlands": "Land of a Thousand Canyons; eastern desert highlands, Veyrathi.",
+    "Nahareth": "Hidden Waters of Qesh; shared subterranean waters and ancient hydraulic installations. Qesh discovered much of the system, not its creator; disruption cause undetermined.",
+    "Saraveth Trail": "Ancient high-elven passage of life; Road of Seven Wells, Road of Blue Lanterns, Sunroad, Qasiran Way; route and site placement not finalized.",
+    "Great Eastway": "King’s Highroad / Long Road / Marchway; principal freight route.",
+    "Prospector’s Road": "Northern alternative via Ostwyck Fens and Redvale, then Ironjaw Pass to Blackvein; pack travelers and livestock more practical than heavy wagons. Potential improvement not underway by default.",
+    "Western Customs House": "L-WB-007, established at western outlet of Lake Ophar into Aldren, Bellamy royal concession, duties both directions. Separate from proposed fortified station near mouth of Storbruhn (P-004).",
+    "Westbridge": "West bank of lower Storbruhn at Great Eastway crossing; Old Span crosses western channel to island.",
+    "Qasari": "Sand elves and fully integrated indigenous desert gnomes with equal rights; six-shooter joint gnomish/elven invention, commonly mistaken for Cadorian.",
+    "Deadfall Creek": "Serevyn (older elven name); woodland tributary of the Storbruhn flowing through Thornhollow. The Common name derives from fallen timber that frequently obstructs its course. The literal meaning of Serevyn is unspecified."
+  }
 }
