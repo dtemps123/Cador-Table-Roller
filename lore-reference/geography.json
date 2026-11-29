@@ -1,6 +1,6 @@
 {
-  "source": "Lore synchronization 261128: Legendarium v1.1, Handbook v0.5, map v0.3, and subsequent approved pantheon development (Divine Concord, Wilderfolk gods, Sylvarath, Khardûm; duergar loss of faith).\n\nApproved hydronym revision 261129: Deadfall Creek (Common), Serevyn (elven).",
-  "coordinates": "Deferred; no numeric hex assignments inferred.",
+  "source": "Lore synchronization 261128: Legendarium v1.1, Handbook v0.5, map v0.3, and subsequent approved pantheon development (Divine Concord, Wilderfolk gods, Sylvarath, Khardûm; duergar loss of faith).\n\nApproved hydronym revision 261129: Deadfall Creek (Common), Serevyn (elven).\n\nApproved hidden subterranean scaffolds 261129; nine new hidden locations, coordinates and access deferred to play.",
+  "coordinates": "38 existing location records have assigned hex coordinates. 32 other records, including the nine new hidden sites, remain unassigned; placement deferred to play. Exact access routes and depths of subterranean sites are unresolved.",
   "features": {
     "Aldren": "Flows west from Lake Ophar to the Sardon Sea; bisects Cador.",
     "Ostwyck": "Traditional eastern border; Ostwyck Fens impede heavy wagon travel.",
@@ -20,6 +20,15 @@
     "Western Customs House": "L-WB-007, established at western outlet of Lake Ophar into Aldren, Bellamy royal concession, duties both directions. Separate from proposed fortified station near mouth of Storbruhn (P-004).",
     "Westbridge": "West bank of lower Storbruhn at Great Eastway crossing; Old Span crosses western channel to island.",
     "Qasari": "Sand elves and fully integrated indigenous desert gnomes with equal rights; six-shooter joint gnomish/elven invention, commonly mistaken for Cadorian.",
-    "Deadfall Creek": "Serevyn (older elven name); woodland tributary of the Storbruhn flowing through Thornhollow. The Common name derives from fallen timber that frequently obstructs its course. The literal meaning of Serevyn is unspecified."
+    "Deadfall Creek": "Serevyn (older elven name); woodland tributary of the Storbruhn flowing through Thornhollow. The Common name derives from fallen timber that frequently obstructs its course. The literal meaning of Serevyn is unspecified.",
+    "Kar-Durim": "The High Gate of Kar-Durim (L-BV-014): ruined fortified western mountain approach to an occupied Hold; ancient doors, access and hex unresolved.",
+    "Thuldren Deep": "The Chimneys (L-BV-015): old industrial service approach to the occupied Iron Hearth; no direct route from Silverhymn Mine established.",
+    "Durn Kharak": "Kingsfall Stair (L-BV-016): ancestral ceremonial approach to the occupied Stone Crown; surviving archive and access unresolved.",
+    "Xal'ithuun": "L-ST-001: central illithid colony beneath the eastern mountains; separate from the occupied Holds, no direct access or route established.",
+    "Violet Seam": "L-ST-002: listening station beneath Blackvein; exact access, location and range unresolved.",
+    "Sixfold": "L-ST-003: experimental relay beneath Redvale; no completed regional psionic network.",
+    "Dry Well": "L-ST-004: acquisition chamber beneath the central grasslands; separate from ordinary captive commerce.",
+    "Pale Sump": "L-ST-005: biological experimental chamber beneath the Longmire; no confirmed waterway access.",
+    "Quiet House": "L-ST-006: experimental conditioning site beneath the Vaelwood; not established as original Hollow Regiment conditioning site."
   }
 }
